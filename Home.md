@@ -31,4 +31,6 @@ Soy Bioingeniero y actualmente estoy realizando la Maestría de Bioingeniería. 
 
 **4. Prototipo de baja fidelidad**
 
+* [Prototipo ](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/PROTOTIPO%20DE%20BAJA%20FIDELIDAD%20-%20Stop%20%26%20Live.pdf)
+
 * [Prototipo FIGMA](https://www.figma.com/file/iI2j0iAWgPTgHzJZfll5Dr/Stop-and-Live?node-id=0%3A1)
