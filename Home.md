@@ -17,16 +17,17 @@ Soy Bioingeniero y actualmente estoy realizando la Maestría de Bioingeniería. 
 
 
 
-**ENTREGABLES: **
+**ENTREGABLES:**
 
-1. Diagrama de casos de uso inicial
-
-
-2. Diagrama de clases inicial
+**1. Diagrama de casos de uso inicial**
 
 
-3. Lean Canvas
+**2. Diagrama de clases inicial**
 
 
-4. Prototipo de baja fidelidad
+**3. Lean Canvas**
 
+
+**4. Prototipo de baja fidelidad**
+
+* [Prototipo FIGMA](https://www.figma.com/file/iI2j0iAWgPTgHzJZfll5Dr/Stop-and-Live?node-id=0%3A1)
