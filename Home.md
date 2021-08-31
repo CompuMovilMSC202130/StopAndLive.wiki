@@ -27,6 +27,7 @@ Soy Bioingeniero y actualmente estoy realizando la Maestría de Bioingeniería. 
 
 **3. Lean Canvas**
 
+* [Lean Canvas](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/Canvas%20Stop%20%26%20Live%20-%20Acorde%C3%B3n.docx)
 
 **4. Prototipo de baja fidelidad**
 
