@@ -19,16 +19,17 @@ Soy Bioingeniero y actualmente estoy realizando la Maestría de Bioingeniería. 
 
 **1. Diagrama de casos de uso inicial**
 
+* [Archivo Casos de uso inicial](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/Casos%20de%20uso%20inicial.png)
 
 **2. Diagrama de clases inicial**
 
 
 **3. Lean Canvas**
 
-* [Lean Canvas](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/Canvas%20Stop%20%26%20Live%20-%20Acorde%C3%B3n.docx)
+* [Archivo Lean Canvas](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/Canvas%20Stop%20%26%20Live%20-%20Acorde%C3%B3n.docx)
 
 **4. Prototipo de baja fidelidad**
 
-* [Prototipo ](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/PROTOTIPO%20DE%20BAJA%20FIDELIDAD%20-%20Stop%20%26%20Live.pdf)
+* [Archivo Prototipo a mano alzada](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/PROTOTIPO%20DE%20BAJA%20FIDELIDAD%20-%20Stop%20%26%20Live.pdf)
 
-* [Prototipo FIGMA](https://www.figma.com/file/iI2j0iAWgPTgHzJZfll5Dr/Stop-and-Live?node-id=0%3A1)
+* [Link Prototipo FIGMA](https://www.figma.com/file/iI2j0iAWgPTgHzJZfll5Dr/Stop-and-Live?node-id=0%3A1)
