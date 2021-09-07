@@ -23,7 +23,7 @@ Soy Bioingeniero y actualmente estoy realizando la Maestría de Bioingeniería. 
 
 **2. Diagrama de clases inicial**
 
-
+[Archivo Diagrama UML](https://github.com/CompuMovilMSC202130/StopAndLive/blob/main/Entregables%20Github/Clase%20UML.png)
 
 **3. Lean Canvas**
 
